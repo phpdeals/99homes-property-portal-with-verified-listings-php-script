@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/99homes-property-portal-with-verified-listings-php-script/sitemap.xml
